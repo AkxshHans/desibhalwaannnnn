@@ -264,7 +264,7 @@ footer{border-top:1px solid #1a1a1a;background:#0f0f0f;padding:46px clamp(16px,3
   </div>
   <div class="photo-wrap">
     <figure class="ph tall" data-slot="hero">
-      <img src="Golden_Ayurvedic_Massage_Ritual-2.png" alt="Ayurvedic full body malish — traditional therapist at work">
+      <img src="img-ayurveda-1.png" alt="Ayurvedic full body malish — traditional therapist at work">
     </figure>
     <div class="badge">DESI<br>TREATMENT<small>PURE CARE</small></div>
   </div>
@@ -289,7 +289,7 @@ footer{border-top:1px solid #1a1a1a;background:#0f0f0f;padding:46px clamp(16px,3
     <ol class="list rv" id="treatList"></ol>
   </div>
   <figure class="ph tall rv" data-slot="treatments">
-    <img src="Cinematic_Gym_Massage_Therapy.png" alt="Deep massage therapy in cinematic gym setting">
+    <img src="img-gym-therapy.png" alt="Deep massage therapy in cinematic gym setting">
   </figure>
 </section>
 
@@ -302,13 +302,13 @@ footer{border-top:1px solid #1a1a1a;background:#0f0f0f;padding:46px clamp(16px,3
     <div class="cards">
       <article class="card rv">
         <figure class="ph wide" data-slot="wrestling">
-          <img src="Intense_Wrestling_Recovery_Massage.png" alt="Working with the Indian wrestling team">
+          <img src="img-wrestling.png" alt="Working with the Indian wrestling team">
         </figure>
         <div class="in"><span class="k">Indian wrestling team</span><h3>Therapist with the Indian wrestling team</h3><p>Desi pahlwan technique — trusted at the highest level of the sport.</p></div>
       </article>
       <article class="card rv">
         <figure class="ph wide" data-slot="raptors">
-          <img src="Raptors_Huddle_in_the_Gym.png" alt="Working with Raptors athletes">
+          <img src="img-raptors.png" alt="Working with Raptors athletes">
         </figure>
         <div class="in"><span class="k">Toronto Raptors</span><h3>Worked with Raptors athletes as a therapist</h3><p>Strength, recovery and relief for professional athletes.</p></div>
       </article>
@@ -358,7 +358,7 @@ footer{border-top:1px solid #1a1a1a;background:#0f0f0f;padding:46px clamp(16px,3
         </div>
       </div>
       <figure class="ph" data-slot="copper-treatment" style="border:0;min-height:280px">
-        <img src="ADHYANN-701.jpg.webp" alt="Copper plate desi ghee treatment">
+        <img src="img-copper.webp" alt="Copper plate desi ghee treatment">
       </figure>
     </div>
 
@@ -539,7 +539,7 @@ footer{border-top:1px solid #1a1a1a;background:#0f0f0f;padding:46px clamp(16px,3
     </div>
   </div>
   <figure class="ph tall rv" data-slot="therapist">
-    <img src="Gym_Team_Huddle_and_Athlete_Coaching.png" alt="Team coaching and athlete therapy session">
+    <img src="img-coaching.png" alt="Team coaching and athlete therapy session">
   </figure>
 </section>
 
@@ -671,12 +671,12 @@ const herbs=[
 document.getElementById('herbsGrid').innerHTML=herbs.map(h=>`<div class="herb"><span class="herb-num">${String(h[0]).padStart(2,'0')}</span><span class="herb-name">${h[1]}</span><span class="herb-latin">${h[2]}</span></div>`).join('');
 
 const galImgs=[
-  {src:'Golden_Ayurvedic_Massage_Ritual-2.png',   alt:'Ayurvedic malish — ancient temple ritual'},
-  {src:'Ayurvedic_Massage_in_Temple_Light.png',    alt:'Ayurvedic massage in temple light'},
-  {src:'Cinematic_Gym_Massage_Therapy.png',        alt:'Deep tissue therapy in the gym'},
-  {src:'Intense_Wrestling_Recovery_Massage.png',   alt:'Intense wrestling recovery massage'},
-  {src:'Raptors_Huddle_in_the_Gym.png',            alt:'Working with Raptors athletes'},
-  {src:'Gym_Team_Huddle_and_Athlete_Coaching.png', alt:'Team coaching and athlete care'}
+  {src:'img-ayurveda-1.png',  alt:'Ayurvedic malish — ancient temple ritual'},
+  {src:'img-ayurveda-2.png',  alt:'Ayurvedic massage in temple light'},
+  {src:'img-gym-therapy.png', alt:'Deep tissue therapy in the gym'},
+  {src:'img-wrestling.png',   alt:'Intense wrestling recovery massage'},
+  {src:'img-raptors.png',     alt:'Working with Raptors athletes'},
+  {src:'img-coaching.png',    alt:'Team coaching and athlete care'}
 ];
 document.getElementById('gal').innerHTML=galImgs.map((g,i)=>`<figure class="ph" data-slot="gallery-${i+1}" style="border:0"><img src="${g.src}" alt="${g.alt}" loading="lazy"></figure>`).join('');
 
